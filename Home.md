@@ -25,7 +25,8 @@ startLocationRobot(DGraph g): this method update the start location that the rob
 theNodeOfTheRobot (Robot r , DGraph g): ): that method get a robot and Dgraph. return in which node that robot is close to such as epsilon (or above him) if is not close to any node the method return null.
 TheEdgeOfTheFruit (Fruit f , DGraph g): this method return the edge that the fruit on him such as epsilon.
 getGradeGame(): this method extract the grade from the information on the game from the server.
-MyGameGUI: this class represent the GUI of the  automatic game, she have a few functions:
+bestNextNode(DGraph g, Robot r): this mehod return to the robot where he need to go, he check which fruit is the closest and go to that fuit, with the shortest path to the source of the fruit.
+MyGameGUI: this class represent the GUI of the  automatic game, he also do the game running , she have a few functions:
 Empty constructor that start the game to manual game follow the level that the user chose 
 initRobotFromList(List <String> l):  that method get a list who describe robot ,build each robot and put him on a list , the method return that list.
 initLine (string lineJson): this method get a string with all the information of the robot (id , source , destination , value …) and use a constructor to build him . she return that robots.
@@ -38,4 +39,6 @@ moveRobotAuto(): this method move the robot atomically , she chose the node she 
 initRobotFromList(List <String> l):  that method get a list who describe robot ,build each robot and put him on a list , the method return that list.
 initLine (string lineJson): this method get a string with all the information of the robot (id , source , destination , value …) and use a constructor to build him . she return that robots.
 Run(): this method is powered by the thread and while the game is running she update the location of the fruit and robot. At the and of the game she print a message of the grade.
-*In the GUI package we have a class that responsible to paint the game (fruit, robot , graph)she also have a repaint. 
+*In the GUI package we have a class that responsible to paint the game (fruit, robot , graph)she also have a repaint.
+If you want to play you need to run the myGamGui class it will open a windows who ask which level you want , after you chose a new Windows who ask you which game you want (manual or automatic) after that the graph will appear and the game will start.at the end of the game a new window will appear and tell you what is your score of that level.  
+
